@@ -1,0 +1,44 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #f4f4f4;
+}
+
+.app {
+  padding: 20px;
+}
+
+.header {
+  color: #333;
+}
+
+table {
+  margin: 20px auto;
+  border-collapse: collapse;
+  width: 60%;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+.pass {
+  background-color: #d4edda;
+  color: green;
+}
+
+.fail {
+  background-color: #f8d7da;
+  color: red;
+}
+
+input {
+  padding: 5px;
+}
+
+button {
+  padding: 8px 12px;
+  margin-left: 10px;
+  cursor: pointer;
+}
